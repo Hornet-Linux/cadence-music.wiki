@@ -29,6 +29,9 @@ Open `https://your-domain/app`, enter the setup code, and pick your admin userna
 ## 3. Listen
 
 - **In a browser:** `https://your-domain/app`. See [[Web Player]].
-- **On Windows:** install [Cadence-Setup.exe](https://github.com/Hornet-Linux/cadence-music/releases/latest/download/Cadence-Setup.exe). Its first-run wizard connects to your server. See [[Desktop App]].
+- **On Windows:** install [Cadence-Setup.exe](https://github.com/Hornet-Linux/cadence-music/releases/latest/download/Cadence-Setup.exe).
+- **On a Mac:** download the [Apple Silicon](https://github.com/Hornet-Linux/cadence-music/releases/latest/download/Cadence-mac-arm64.dmg) or [Intel](https://github.com/Hornet-Linux/cadence-music/releases/latest/download/Cadence-mac-x64.dmg) disk image. The first launch needs right-click → Open.
+
+The app's first-run wizard connects to your server. See [[Desktop App]].
 
 Then connect [[Spotify]] and/or [[Apple Music]], and invite people from the [[Admin Panel]].

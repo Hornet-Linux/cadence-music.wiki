@@ -14,6 +14,7 @@ npm run lint
 npm run build      # desktop build
 npm run build:web  # web player build
 npm run electron:build:win   # Windows installer (electron-builder)
+npm run electron:build:mac   # macOS disk images (run on a Mac)
 ```
 
 ## Server
@@ -31,7 +32,7 @@ npm run typecheck
 
 1. Bump the version in `apps/desktop/package.json`, `apps/server/package.json` and `apps/server/src/version.ts`.
 2. Push to `main` and wait for CI to pass.
-3. Tag and push: `git tag v0.1.2 && git push origin v0.1.2`. CI publishes the GitHub Release with `Cadence-Setup.exe`.
+3. Tag and push: `git tag v0.1.2 && git push origin v0.1.2`. CI publishes the GitHub Release with `Cadence-Setup.exe` and the two Mac `.dmg` files.
 
 ## Docs
 

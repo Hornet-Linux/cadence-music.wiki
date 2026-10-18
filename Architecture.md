@@ -50,4 +50,6 @@ GitHub Actions (`.github/workflows/ci.yml`) runs on every push:
 - Server: lint, typecheck and tests.
 - Docker: builds the image, runs a smoke test, a browser test of the web player (sign up, sign in, play a track), shellcheck, and scripted runs of `setup.sh`.
 
-Pushing a tag like `v0.1.1` publishes a GitHub Release with `Cadence-Setup.exe`.
+A macOS job builds Apple Silicon and Intel disk images, checks their signatures and confirms Widevine loads.
+
+Pushing a tag like `v0.1.2` publishes a GitHub Release with `Cadence-Setup.exe` and both Mac `.dmg` files.

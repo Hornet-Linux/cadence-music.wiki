@@ -10,7 +10,7 @@ It's **plugin-first**: the app is a clean player shell, and nearly everything el
 | --- | --- |
 | **Server** | One Docker container on your VPS or home server. Accounts, sign-in (password or SSO), listening history, an optional music-file library, and the web pages below. |
 | **Web player** | The full app in a browser at `https://your-domain/app`, like open.spotify.com. |
-| **Windows app** | `Cadence-Setup.exe`. The same app, plus DRM playback for Spotify/Apple Music and local files on your PC. |
+| **Desktop app** | Windows (`Cadence-Setup.exe`) and macOS (`.dmg`). The same app, plus DRM playback for Spotify/Apple Music and local files on your computer. |
 | **Admin panel** | `https://your-domain/admin`: manage people, sign-up and the library. |
 | **Landing / sign-up page** | `https://your-domain/`: lets people create accounts when you allow it. |
 
@@ -27,6 +27,6 @@ It's **plugin-first**: the app is a clean player shell, and nearly everything el
 
 ## Links
 
-- **Download:** [Cadence-Setup.exe (latest)](https://github.com/Hornet-Linux/cadence-music/releases/latest/download/Cadence-Setup.exe)
+- **Download:** [Windows](https://github.com/Hornet-Linux/cadence-music/releases/latest/download/Cadence-Setup.exe) · [Mac, Apple Silicon](https://github.com/Hornet-Linux/cadence-music/releases/latest/download/Cadence-mac-arm64.dmg) · [Mac, Intel](https://github.com/Hornet-Linux/cadence-music/releases/latest/download/Cadence-mac-x64.dmg)
 - **Releases:** https://github.com/Hornet-Linux/cadence-music/releases
 - **Issues:** https://github.com/Hornet-Linux/cadence-music/issues
