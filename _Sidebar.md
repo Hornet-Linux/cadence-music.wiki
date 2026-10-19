@@ -8,6 +8,7 @@
 **Using Cadence**
 - [[Web Player]]
 - [[Desktop App]]
+- [[iOS App with Xcode]]
 - [[Library and Playback]]
 - [[Listening History]]
 

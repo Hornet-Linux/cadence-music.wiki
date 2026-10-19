@@ -18,7 +18,7 @@ It's **plugin-first**: the app is a clean player shell, and nearly everything el
 
 - New? → [[Getting Started]]
 - Running the server → [[Self-Hosting]] · [[Configuration]]
-- Using it → [[Web Player]] · [[Desktop App]] · [[Library and Playback]] · [[Listening History]]
+- Using it → [[Web Player]] · [[Desktop App]] · [[iOS App with Xcode]] · [[Library and Playback]] · [[Listening History]]
 - People and access → [[Accounts and Sign-in]] · [[Single Sign-On (OIDC)|Single-Sign-On-OIDC]] · [[Admin Panel]]
 - Streaming services → [[Spotify]] · [[Apple Music]]
 - Under the hood → [[Architecture]] · [[Plugins]] · [[Server API]] · [[Security]]
