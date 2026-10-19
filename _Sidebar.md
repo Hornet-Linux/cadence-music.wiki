@@ -8,8 +8,9 @@
 **Using Cadence**
 - [[Web Player]]
 - [[Desktop App]]
-- [[iOS App with Xcode]]
+- [[iOS App]]
 - [[Library and Playback]]
+- [[Liked Songs and Playlists]]
 - [[Listening History]]
 
 **People**
@@ -26,6 +27,7 @@
 - [[Plugins]]
 - [[Server API]]
 - [[Security]]
+- [[iOS App with Xcode]]
 
 **Help**
 - [[Troubleshooting]]

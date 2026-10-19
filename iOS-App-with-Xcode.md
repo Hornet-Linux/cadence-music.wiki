@@ -1,6 +1,6 @@
 # Running the iOS App with Xcode
 
-This guide builds the iOS app (`apps/ios`) from source on a Mac and installs it on your iPhone or iPad straight from Xcode, using a free Apple ID. If you just want to install the prebuilt app without a Mac, use **Cadence.ipa** from the [latest release](https://github.com/Hornet-Linux/cadence-music/releases/latest) with Sideloadly or AltStore instead (see [docs/IOS.md](https://github.com/Hornet-Linux/cadence-music/blob/main/docs/IOS.md)).
+This guide builds the iOS app (`apps/ios`) from source on a Mac and installs it on your iPhone or iPad straight from Xcode, using a free Apple ID. If you just want to install the prebuilt app, follow [[iOS App]] instead: it uses **Cadence.ipa** from the [latest release](https://github.com/Hornet-Linux/cadence-music/releases/latest) with Sideloadly or AltStore and needs no Mac.
 
 The app is a small native shell around your server's web player at `/app`, so you need a running Cadence server to use it (see [[Getting Started]]).
 
