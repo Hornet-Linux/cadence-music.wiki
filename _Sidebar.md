@@ -12,6 +12,7 @@
 - [[Library and Playback]]
 - [[Liked Songs and Playlists]]
 - [[Listening History]]
+- [[AI DJ]]
 
 **People**
 - [[Accounts and Sign-in]]

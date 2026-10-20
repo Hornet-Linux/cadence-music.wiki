@@ -34,6 +34,7 @@ This wiki is written for people who have never hosted anything before. Every gui
 - [[Library and Playback]] — pages, queue, player bar, shortcuts
 - [[Liked Songs and Playlists]]
 - [[Listening History]]
+- [[AI DJ]] — a personal DJ powered by a local LLM through Ollama
 
 **People**
 - [[Accounts and Sign-in]] — kinds of accounts, sign-up modes, sessions
