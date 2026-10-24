@@ -53,6 +53,17 @@ Settings that are fixed inside the Docker image and only matter if you run the s
 | `SIGNUP_INVITE_CODE` | none | Required when `SIGNUP_MODE=invite`; 6–64 letters, numbers, `-` or `_`. |
 | `APP_DOWNLOAD_URL` | latest Windows installer on GitHub | Where the **Download** button on the landing page (`https://your-domain/`) points. |
 
+## AI DJ (Ollama)
+
+Runs the AI DJ's model on the server. See [[AI DJ]].
+
+| Variable | Default | Description |
+| --- | --- | --- |
+| `COMPOSE_PROFILES` *(compose)* | none | Add `ollama` (CPU) or `ollama-gpu` (NVIDIA GPU) to start the bundled Ollama container, e.g. `https,ollama`. |
+| `OLLAMA_URL` | none | The Ollama the server calls, e.g. `http://ollama:11434`. Must be a plain `http(s)` address. When set, the server registers it as the "Ollama (this server)" provider and downloads the model. |
+| `OLLAMA_MODEL` | `llama3.2:3b` | The model to use and download. Letters, numbers and `. : / _ -` only. |
+| `LLM_CHAT_ENABLED` | off | `1` lets signed-in people send free-form prompts to the server's AI provider (needed by the AI plugins); `0` forces it off. Overrides the admin setting. |
+
 ## Single sign-on (OIDC)
 
 Setting `OIDC_ISSUER` and `OIDC_CLIENT_ID` turns single sign-on on; `PUBLIC_URL` must be set too, or the server refuses to start with a clear error. Walkthrough: [[Single Sign-On (OIDC)|Single-Sign-On-OIDC]].

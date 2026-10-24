@@ -74,6 +74,16 @@ curl -s "https://music.example.com/api/tracks?q=beatles&limit=20" -H "Authorizat
 
 A **track** in history, likes and playlists is `{ id, title, artists: [{ id, name }], album?, artwork?, durationSec?, source? }`. `artwork` must be an `https://` URL. Text fields are capped at 500 characters; a playlist name at 100; a playlist at 5,000 tracks.
 
+### AI DJ
+
+| Method | Path | Purpose |
+| --- | --- | --- |
+| GET | `/api/llm/presets` | One-click provider starting points, including Ollama. |
+| GET | `/api/llm/providers` | AI providers you can use (the server's, plus your own computers'). Keys are never returned. |
+| POST | `/api/llm/status` | `{ provider? }` → whether the provider is reachable and which models it has (for Ollama, `/api/tags`). 30 per 10 minutes. |
+| POST | `/api/dj/picks` | `{ profile: { topArtists, genres, topTracks, recentTracks }, mood?, switchUp?, avoid?, count?, provider? }` → `{ picks }`. The server builds the prompt and calls the provider (Ollama's `/api/chat` with a JSON schema). 20 per 10 minutes, one at a time. `409 no_provider` if none is set up. |
+| POST | `/api/llm/chat` | Free-form chat for plugins. Off unless the server owner enables it (`403 chat_disabled`). |
+
 ## Admin only
 
 | Method | Path | Purpose |
@@ -85,6 +95,8 @@ A **track** in history, likes and playlists is `{ id, title, artists: [{ id, nam
 | PATCH | `/api/admin/users/:id` | `{ isAdmin?, password?, displayName? }`. Setting a password ends that person's sessions. |
 | POST | `/api/admin/users/:id/sign-out` | Ends all their sessions → `{ signedOut }`. |
 | DELETE | `/api/admin/users/:id` | Deletes the account and everything it owns. |
+| GET / POST | `/api/admin/llm/providers` | List or add AI providers, e.g. `{ name, kind: "ollama", baseUrl: "http://ollama:11434", model }`. |
+| POST | `/api/admin/llm/test` | Tries provider settings before you save them. |
 | PUT | `/api/admin/signup` | `{ mode: "closed" \| "open" \| "invite", inviteCode? }`. An empty invite code generates one. |
 
 ## Error codes you may see
